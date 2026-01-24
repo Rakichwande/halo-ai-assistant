@@ -1,0 +1,6 @@
+SpeechRecognition==3.14.5
+pyttsx3==2.99
+mtranslate==1.8
+colorama==0.4.6
+requests==2.32.5
+PyAudio==0.2.14
